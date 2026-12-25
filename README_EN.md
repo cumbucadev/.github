@@ -2,8 +2,8 @@
 
 [Versão em Português](/README.md)
 
-This repository holds the organization profile and the files GitHub applies by default to every public
-Cumbuca Dev repository.
+This repository holds the organization profile, the files GitHub applies by default to every public
+Cumbuca Dev repository and the models for creating a new repository.
 
 | File | Purpose |
 | --- | --- |
@@ -13,6 +13,8 @@ Cumbuca Dev repository.
 | [.github/ISSUE_TEMPLATE/](/.github/ISSUE_TEMPLATE) | Issue forms and routing links |
 | [.github/pull_request_template.md](/.github/pull_request_template.md) | Pull Request template |
 | [.github/FUNDING.yml](/.github/FUNDING.yml) | Sponsor button |
+| [workflow-templates/](/workflow-templates) | Workflows offered in each repository's Actions tab |
+| [modelos/](/modelos) | Files to copy, because GitHub does not inherit them |
 
 ## How it works
 
@@ -29,6 +31,18 @@ Cumbuca Dev repository.
   (`https://github.com/cumbucadev/.github/blob/main/...`) to reference them.
 - `LICENSE`, `CODEOWNERS`, `dependabot.yml` and workflows are **not** inherited. Each repository needs
   its own; the ones here apply only to this repository.
+
+## Creating a new repository
+
+1. Create an empty public repository. The defaults above already apply, with nothing to copy.
+2. Copy [LICENSE](/LICENSE) to the root and [CODEOWNERS](/.github/CODEOWNERS) to `.github/`.
+3. Copy what the project needs from [modelos/](/modelos) and replace `<nome-do-repositório>` and
+   `<nome-do-repo>` with the real name. `dependabot.yml` goes in `.github/`; the others go in the root.
+   The `.gitignore` is for Python projects.
+4. In **Actions > New workflow**, choose the Cumbuca Dev workflows.
+
+Do not copy `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `FUNDING.yml` or the issue and PR templates: a copy
+would stop the repository from using the default.
 
 Official documentation:
 [default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
