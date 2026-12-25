@@ -1,0 +1,5 @@
+{
+  "name": "Cumbuca Dev: fechar issues e PRs parados",
+  "description": "Marca e fecha issues e Pull Requests sem atividade.",
+  "iconName": "octicon clock"
+}

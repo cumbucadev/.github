@@ -1,0 +1,5 @@
+{
+  "name": "Cumbuca Dev: validar título do PR",
+  "description": "Confere se o título do Pull Request segue o Conventional Commits.",
+  "iconName": "octicon check-circle"
+}
