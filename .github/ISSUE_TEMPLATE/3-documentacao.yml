@@ -1,0 +1,18 @@
+name: 📄 Corrigir ou melhorar a documentação / Fix or improve documentation
+description: Texto confuso, link quebrado, tradução ou informação que falta neste repositório. / Unclear text, broken link, translation or missing information in this repository.
+labels: ["documentation"]
+body:
+  - type: input
+    id: local
+    attributes:
+      label: Onde está? / Where is it?
+      description: Link da página ou caminho do arquivo. / Page link or file path.
+      placeholder: README.md
+    validations:
+      required: true
+  - type: textarea
+    id: ajuste
+    attributes:
+      label: O que precisa mudar? / What needs to change?
+    validations:
+      required: true
