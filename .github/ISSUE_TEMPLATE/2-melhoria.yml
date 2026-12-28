@@ -1,0 +1,21 @@
+name: ✨ Sugerir uma melhoria / Suggest an improvement
+description: Uma funcionalidade, conteúdo ou ajuste novo para este repositório. / A new feature, content or change for this repository.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivacao
+    attributes:
+      label: Qual problema ou necessidade isso resolve? / What problem or need does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: O que você propõe? / What do you propose?
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional / Additional context
+      description: Alternativas, exemplos, links ou imagens. / Alternatives, examples, links or images.

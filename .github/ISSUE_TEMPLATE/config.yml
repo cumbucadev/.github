@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Dúvidas e ideias / Questions and ideas
+    url: https://github.com/cumbucadev/comunidade/discussions
+    about: Converse com a comunidade no Discussions. / Talk to the community on Discussions.
+  - name: 💜 Quero ser uma pessoa voluntária / Become a volunteer
+    url: https://github.com/cumbucadev/comunidade/issues/new/choose
+    about: Comece pelo repositório comunidade. / Start at the comunidade repository.
+  - name: 🗓️ Divulgar um evento / Submit an event
+    url: https://github.com/cumbucadev/agenda-palestrinha/issues/new?template=adicionar_evento.yml
+    about: Eventos são cadastrados na agenda-palestrinha. / Events are registered in agenda-palestrinha.
+  - name: 💡 Sugerir um post para o blog / Suggest a blog post
+    url: https://github.com/cumbucadev/blog/issues/new/choose
+    about: Ideias de post são registradas no repositório blog. / Post ideas are tracked in the blog repository.
